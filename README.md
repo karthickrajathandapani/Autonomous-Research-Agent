@@ -1,6 +1,3 @@
-Autonomous Research Agent
-
-```markdown
 # Autonomous Research Agent
 
 ## Overview
@@ -37,5 +34,5 @@ An AI-powered research assistant capable of searching the web, gathering informa
 
 ## Installation
 
-```bash
+bash
 pip install langchain duckduckgo-search
